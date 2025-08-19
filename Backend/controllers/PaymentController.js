@@ -37,7 +37,7 @@ export const paymentVerification = async (req, res) => {
     if (isAuthentic) {
         // ✅ Redirect to your FRONTEND domain
         return res.redirect(
-            `https://manpower-service-supply-rollback-cc.vercel.app/paymentSuccess?reference=${razorpay_payment_id}`
+            `https://manpower-backend-9jh5.onrender.com/paymentSuccess?reference=${razorpay_payment_id}`
         );
     } else {
         return res.status(400).json({
